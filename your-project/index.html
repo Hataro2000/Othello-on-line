@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>オセロバリアント</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="game-container">
+    <div id="status">手番: 黒</div>
+    <div id="cost-container">
+      <span>黒コスト: <span id="black-cost">0</span></span>
+      <span>白コスト: <span id="white-cost">0</span></span>
+    </div>
+    <div class="controls">
+      <button id="pass-btn">パス</button>
+      <button id="btn-double-action">二回行動</button>
+      <button id="force-flip">強制反転</button>
+      <button id="effect-single">単体変換</button>
+      <button id="effect-double">複数変換</button>
+      <button id="effect-area">広域変換</button>
+      <button id="effect-surround">包囲転化</button>
+      <button id="effect-chain">連鎖侵食</button>
+      <button id="effect-total">完全制圧</button>
+    </div>
+    <div id="board"></div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
